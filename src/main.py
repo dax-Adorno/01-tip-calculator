@@ -46,6 +46,7 @@ def main() -> None:
     print(f"Propina: ${propina:.2f}")
     print(f"Total a pagar: ${total:.2f}")
     print(f"Total por persona: ${por_persona:.2f}")
+    print("Si te resulto util vista mi porfolio en guithub con mas de 60 proyectos! https://dax-adorno.github.io/")
 
 
 if __name__ == "__main__":
